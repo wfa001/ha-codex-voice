@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Codex Voice",
+        "description": "Send questions and selected sensor readings to Codex for spoken answers. No device control."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sensor access",
+        "description": "Selected numeric readings, labels and timestamps are sent to Codex with every question. Leave empty for no access.",
+        "data": {
+          "sensors": "Sensors (up to 10)",
+          "labels": "Optional labels with units, keyed by entity ID"
+        }
+      }
+    },
+    "error": {
+      "limit": "Select up to ten sensors.",
+      "invalid_label": "Use short text labels (1–48 characters)."
+    }
+  }
+}

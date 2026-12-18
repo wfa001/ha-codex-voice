@@ -1,0 +1,16 @@
+home-assistant-frontend==20261125.5
+ha-ffmpeg==3.2.2
+infrared-protocols==10.9.0
+rf-protocols==4.3.0
+PyTurboJPEG==1.8.3
+gazetteer-matcher==1.1.0
+hassil==3.13.1
+home-assistant-intents==2026.12.1
+pymicro-vad==1.0.1
+pyspeex-noise==1.0.2
+numpy
+aiohasupervisor==0.11.0
+mutagen
+homeassistant==2026.12.2
+
+imageio-ffmpeg==0.8.2

@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/bridge.py
+!/voice.py
+!/test_core.py
+!/test_bridge.py
+!/test-deps.txt
+!/requirements.txt
+!/custom_components/
+!/custom_components/codex_voice/
+!/custom_components/codex_voice/__init__.py
+!/custom_components/codex_voice/config_flow.py
+!/custom_components/codex_voice/conversation.py
+!/custom_components/codex_voice/manifest.json
+!/custom_components/codex_voice/strings.json
