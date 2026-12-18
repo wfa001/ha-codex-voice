@@ -2,7 +2,16 @@
 
 Codex Voice beantwortet Fragen auf Deutsch und kann dazu ausgewählte Messwerte aus Home Assistant heranziehen. Die Integration passt zwischen die Spracherkennung und die Sprachausgabe eines Assist-Profils. Beide Sprachdienste bleiben frei wählbar.
 
-## Datenschutz und Grenzen
+## Zwei Betriebsarten
+
+| Modus | Welche Fragen kann ich stellen? | Einrichtung |
+| --- | --- | --- |
+| Standard | „Wie warm ist der Speicher?“ Die Bridge verwendet die ausgewählten Messwerte. | Voreinstellung, siehe unten |
+| Agent | „Wie viele Automationen sind eingeschaltet?“ oder „Analysiere im Hintergrund die letzten Läufe der Heizungsautomation.“ | [Lesenden MCP-Zugang auf dem CLI-Server einrichten](AGENT.md) |
+
+Der Agent ist optional. Er kann Daten außerhalb der Sensorauswahl abrufen. Jeder in Hörweite kann Fragen stellen. Lies vor dem Aktivieren die [Datenschutzhinweise zum Agenten](AGENT.md). HACS installiert nur die Integration. Beide Modi verwenden dieselbe HA-Integration und dasselbe Assist-Profil. Der Wechsel erfolgt auf dem CLI-Server.
+
+## Datenschutz und Grenzen im Standardmodus
 
 - Anfangs ist kein Sensor freigegeben. Unter **Geräte & Dienste → Codex Voice → Konfigurieren** kannst du bis zu zehn numerische Sensoren auswählen. Optional sind eigene Bezeichnungen mit Einheit möglich.
 - Bei jeder Frage bekommt Codex den erkannten Text sowie alle freigegebenen Zahlen mit Bezeichnung und Zeitstempel. Ohne eigene Bezeichnung werden Anzeigename und Einheit verwendet. Unbekannte Werte werden ausgelassen. Die Verarbeitung über Codex kann Daten an OpenAI übertragen.
@@ -137,6 +146,8 @@ HACS aktualisiert nur den HA-Teil. Prüfe vor einem Wechsel die Versionshinweise
 
 ## Test und Rückweg
 
-Die Tests verwenden eine temporäre HA-Instanz beziehungsweise simulierte Geräte und eine echte Codex-Anmeldung. Dabei können Kosten oder Kontingentverbrauch entstehen. Die Testdaten sind erfunden. Mit Python 3.14 die Abhängigkeiten aus `test-deps.txt` installieren und `python test_bridge.py` sowie `python test_core.py` ausführen. Für den Core-Test wird FFmpeg im Suchpfad benötigt.
+Mit `python test_agent.py` kannst du die Moduswahl, Sperren, Datenfilter und Hintergrundaufträge offline prüfen. Dafür genügen die Pakete aus `requirements.txt`.
+
+Die folgenden beiden Tests verwenden eine temporäre HA-Instanz beziehungsweise simulierte Geräte und eine echte Codex-Anmeldung. Dabei können Kosten oder Kontingentverbrauch entstehen. Die Testdaten sind erfunden. Mit Python 3.14 die Abhängigkeiten aus `test-deps.txt` installieren und `python test_bridge.py` sowie `python test_core.py` ausführen. Für den Core-Test wird FFmpeg im Suchpfad benötigt.
 
 Zum Entfernen zunächst am Sprachgerät das bisherige Profil wählen, den Dienst stoppen und das neue Profil sowie die Integration entfernen. Danach können die Integrationsdateien entfernt und nur für diesen Dienst angelegte Zugangsdaten widerrufen werden.

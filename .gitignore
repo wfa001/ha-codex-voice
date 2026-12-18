@@ -20,3 +20,7 @@
 !/custom_components/codex_voice/translations/
 !/custom_components/codex_voice/translations/en.json
 !/custom_components/codex_voice/translations/de.json
+!/agent.py
+!/voice_reader.py
+!/test_agent.py
+!/AGENT.md
