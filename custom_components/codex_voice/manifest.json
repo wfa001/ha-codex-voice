@@ -1,13 +1,16 @@
 {
   "domain": "codex_voice",
   "name": "Codex Voice",
-  "version": "0.2.0",
+  "codeowners": [
+    "@wfa001"
+  ],
   "config_flow": true,
   "dependencies": [
     "conversation",
     "websocket_api"
   ],
+  "documentation": "https://github.com/wfa001/ha-codex-voice",
   "iot_class": "cloud_polling",
-  "codeowners": [],
-  "documentation": "https://developers.openai.com/codex/app-server/"
+  "issue_tracker": "https://github.com/wfa001/ha-codex-voice/issues",
+  "version": "0.2.1"
 }

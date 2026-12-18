@@ -14,3 +14,9 @@
 !/custom_components/codex_voice/conversation.py
 !/custom_components/codex_voice/manifest.json
 !/custom_components/codex_voice/strings.json
+!/hacs.json
+!/custom_components/codex_voice/brand/
+!/custom_components/codex_voice/brand/icon.png
+!/custom_components/codex_voice/translations/
+!/custom_components/codex_voice/translations/en.json
+!/custom_components/codex_voice/translations/de.json
